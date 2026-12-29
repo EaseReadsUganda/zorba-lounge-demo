@@ -1,0 +1,6 @@
+{
+  "name": "THE NOCTURNE",
+  "description": "Late-night dining sanctuary, intimate tastings, absinthe rituals, and midnight small plates. No rush. Night is ours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
